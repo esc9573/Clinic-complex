@@ -529,20 +529,30 @@
              height: auto;
          }
          .right-two {
-             position: relative;
-             height: auto;
+             position: absolute;
+             width: 98%;
+             z-index: 1;
+             height: 400px;
          }
          .two-img-title {
              height: 300px;
          }
          .left-two {
-             top: 0;
-             padding: 20px;
+             position: relative;
+             top: 30%;
+             justify-content: center;
+             align-items: center;
+             z-index: 2;
          }
          .two-text h1,
          .two-text h1 span {
-             font-size: 28px;
+             font-size: 20px;
              width: 100%;
+         }
+         .two-text p {
+             font-size: 18px;
+             color: #11111157;
+             font-weight: lighter;
          }
          .card-presonal {
              width: 100%;
